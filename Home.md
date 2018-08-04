@@ -1,6 +1,6 @@
-![Lottie Vectors!](https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vectors_title.jpg)
+<IMG SRC=https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vectors_title.jpg HEIGHT=200 WIDTH=90%><BR>
 # **Welcome to Lottie Vectors!**
-**==========================**
+****
 
 ![Lottie Vectors Screen Shot](https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vecteurs_figure_30_juillet_2018_processed_data.png)
 
