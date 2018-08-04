@@ -1,6 +1,8 @@
 # **Welcome to Lottie Vectors!**
 **==========================**
 
+![Lottie Vectors Screen Shot](https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vecteurs_figure_30_juillet_2018_processed_data.png)
+
 This is a _'route' _and _'force' _display for 2 dimensional vectors over a coordinate space which though displays the data in 2D uses the Z for the force component when the display is rotated by the user.
 
 
