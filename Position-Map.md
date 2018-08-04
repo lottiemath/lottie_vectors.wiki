@@ -12,9 +12,7 @@ A typical position map is shown below
 
 LOTTIE VECTEURS POSITION MAP DATA
 
-![Position Map from Lottie Vectors](https://github.com/lottiemath/lottie_vectors/blob/master/lotie_vectors_fileformat.PNG)
-
-
+![Position Map output from Lottie Vectors](https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vectors_position_map.PNG)
 
 This is a typical position map output for 6 vectors. The data is in column order as :
 
