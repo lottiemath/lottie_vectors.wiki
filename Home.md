@@ -1,3 +1,4 @@
+![Lottie Vectors!](https://github.com/lottiemath/lottie_vectors/blob/master/lottie_vectors_title.jpg)
 # **Welcome to Lottie Vectors!**
 **==========================**
 
