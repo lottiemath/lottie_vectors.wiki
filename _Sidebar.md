@@ -9,6 +9,8 @@
 
 [File Format](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors-File-Formats)
 
+[Program Options](https://github.com/lottiemath/lottie_vectors/wiki/Program-Options)
+
 [Matrices](https://github.com/lottiemath/lottie_vectors/wiki/Example-Vector-Matrices)
 
 [Vector References](https://github.com/lottiemath/lottie_vectors/wiki/Vector-References)
