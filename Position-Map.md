@@ -17,6 +17,27 @@ LOTTIE VECTEURS POSITION MAP DATA
 This is a typical position map output for 6 vectors. The data is in column order as :
 
 
+Column 1 : Position X Coordinate 
+Column 2 : Position Y Coordinate 
+Column 3 : Position Magnitude
+
+Column 4 : Position Degree Absolute (Where 0 degree is x=x y=+inf)
+Column 5 : Position Degree Relative (Where 0 degree is direction of last heading)
+
+Column 6 : Force Magnitude Absolute
+Column 7 : Force Magnitude Relative (Relative to force's direction with last heading and position magnitude)
+
+Column 8 : Force Degree Absolute (Where 0 degree is x=x y=+inf)
+Column 9 : Force Degree Relative (Where 0 degree is direction of last heading)
+
+Column 10 : Position to Force vector tip X Coordinate
+Column 11 : Position to Force vector tip Y Coordinate
+
+Column 12 : Position relative X Coordinate (relative from the last position)
+Column 13 : Position relative Y Coordinate (relative from the last position)
+
+
+
 
 
    
