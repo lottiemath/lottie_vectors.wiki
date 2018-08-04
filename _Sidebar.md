@@ -1,6 +1,15 @@
 <B>Lottie Vectors runs Under the Matlab(tm) platform and is free!</B>
 
+
+[Lottie Vectors Home](https://github.com/lottiemath/lottie_vectors/wiki)
+
+--
+
 [Position Map](https://github.com/lottiemath/lottie_vectors/wiki/Position-Map)
+
+[File Format](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors-File-Formats)
+
+[Vector References](https://github.com/lottiemath/lottie_vectors/wiki/Vector-References)
 
 See the main code page for more information, examples and screenshots.
 
