@@ -9,7 +9,10 @@
 
 [File Format](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors-File-Formats)
 
+[Matrices](https://github.com/lottiemath/lottie_vectors/wiki/Example-Vector-Matrices)
+
 [Vector References](https://github.com/lottiemath/lottie_vectors/wiki/Vector-References)
+
 
 See the main code page for more information, examples and screenshots.
 
