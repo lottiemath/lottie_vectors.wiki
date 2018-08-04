@@ -8,6 +8,8 @@
 
 **==============**
 
+![](https://github.com/lottiemath/lottie_vectors/blob/master/lotie_vectors_fileformat.PNG)
+
 By default the filename if enabled, is "vectors.dat".
 It's location is whereever MatLab(tm) looks for files, this
 is probably the directory you loaded Lottie Vectors from.
