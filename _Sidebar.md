@@ -5,6 +5,8 @@
 
 --
 
+[About](https://github.com/lottiemath/lottie_vectors/wiki/What-Is-Lottie-Vectors%3F)
+
 [Position Map](https://github.com/lottiemath/lottie_vectors/wiki/Position-Map)
 
 [File Format](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors-File-Formats)
