@@ -7,6 +7,8 @@
 
 [About](https://github.com/lottiemath/lottie_vectors/wiki/What-Is-Lottie-Vectors%3F)
 
+[Main Window](https://github.com/lottiemath/lottie_vectors/wiki/Main-Window-Description-of-Buttons-and-Options---Lottie-Vectors)
+
 [Position Map](https://github.com/lottiemath/lottie_vectors/wiki/Position-Map)
 
 [File Format](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors-File-Formats)
@@ -24,5 +26,5 @@ See the main code page for more information, examples and screenshots.
 
 ------
 
-Thankyou for visiting Lottie Vectors on GitHub!
+__Thankyou for visiting Lottie Vectors on GitHub!
 
