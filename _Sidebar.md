@@ -15,6 +15,8 @@
 
 [Matrices](https://github.com/lottiemath/lottie_vectors/wiki/Example-Vector-Matrices)
 
+[Vector Types](https://github.com/lottiemath/lottie_vectors/wiki/Lottie-Vectors---Vector-Types)
+
 [Vector References](https://github.com/lottiemath/lottie_vectors/wiki/Vector-References)
 
 
